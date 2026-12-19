@@ -1,0 +1,462 @@
+[
+  {
+    "slug": "what-is-retrieval-augmented-generation",
+    "title": "What Is Retrieval-Augmented Generation (RAG)?",
+    "summary": "How businesses get AI assistants to answer from their own documents.",
+    "category": "AI",
+    "date": "7 December 2026",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Retrieval-augmented generation (RAG) is a technique where an AI system first retrieves relevant passages from your own content and then asks a language model to answer using those passages. It keeps answers current and traceable without retraining the model."
+      },
+      {
+        "type": "h2",
+        "text": "How does RAG work?"
+      },
+      {
+        "type": "p",
+        "text": "A RAG system has a short pipeline:"
+      },
+      {
+        "type": "li",
+        "text": "Split documents into passages and index them"
+      },
+      {
+        "type": "li",
+        "text": "Find the passages most relevant to a question"
+      },
+      {
+        "type": "li",
+        "text": "Give those passages to the language model"
+      },
+      {
+        "type": "li",
+        "text": "Return the answer with links to its sources"
+      },
+      {
+        "type": "h2",
+        "text": "When should you use it?"
+      },
+      {
+        "type": "p",
+        "text": "Use RAG when answers live in policies, manuals, contracts or knowledge bases that change often. It is not a substitute for a database query when you need exact totals."
+      },
+      {
+        "type": "h2",
+        "text": "What should you check before launch?"
+      },
+      {
+        "type": "p",
+        "text": "Quality depends on the content and the retrieval step."
+      },
+      {
+        "type": "li",
+        "text": "Remove outdated and duplicate documents"
+      },
+      {
+        "type": "li",
+        "text": "Enforce the same access permissions as the source"
+      },
+      {
+        "type": "li",
+        "text": "Test with real questions and review wrong answers"
+      },
+      {
+        "type": "li",
+        "text": "Let the assistant say when it does not know"
+      },
+      {
+        "type": "h2",
+        "text": "Frequently asked questions"
+      },
+      {
+        "type": "h3",
+        "text": "Does RAG stop AI hallucinations?"
+      },
+      {
+        "type": "p",
+        "text": "It reduces them by grounding answers in retrieved text, but does not eliminate them. Citations and testing are still needed."
+      }
+    ]
+  },
+  {
+    "slug": "how-to-choose-a-process-to-automate",
+    "title": "How to Choose Your First Business Process to Automate",
+    "summary": "A practical filter for picking an automation project that pays off.",
+    "category": "Business Automation",
+    "date": "7 December 2026",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Automate first a process that is frequent, follows clear rules, causes visible errors or delays, and has an owner who can measure the improvement."
+      },
+      {
+        "type": "h2",
+        "text": "How do you score candidates?"
+      },
+      {
+        "type": "p",
+        "text": "List repetitive tasks and rate each one."
+      },
+      {
+        "type": "li",
+        "text": "How often it happens"
+      },
+      {
+        "type": "li",
+        "text": "How many people touch it"
+      },
+      {
+        "type": "li",
+        "text": "How rule-based it is"
+      },
+      {
+        "type": "li",
+        "text": "What a mistake costs"
+      },
+      {
+        "type": "h2",
+        "text": "Fix the process before automating it"
+      },
+      {
+        "type": "p",
+        "text": "Remove unnecessary approvals and duplicate entry first. Automating a confused process only produces confusion faster."
+      },
+      {
+        "type": "h2",
+        "text": "Measure before and after"
+      },
+      {
+        "type": "p",
+        "text": "Record current turnaround time and error rate so the result can be judged on evidence."
+      }
+    ]
+  },
+  {
+    "slug": "how-custom-software-development-is-transforming-healthcare-in-2025",
+    "title": "How Custom Software Is Transforming Healthcare",
+    "summary": "Why providers are moving from one-size-fits-all systems to software shaped around care.",
+    "category": "Healthcare",
+    "date": "15 January 2025",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Custom healthcare software improves care and efficiency by fitting clinical workflows: it connects patient records, communication, billing and patient portals instead of forcing staff to work around generic tools."
+      },
+      {
+        "type": "h2",
+        "text": "Beyond one-size-fits-all"
+      },
+      {
+        "type": "p",
+        "text": "Healthcare providers increasingly choose systems that address their specific needs, from electronic health records that integrate with existing workflows to AI-assisted diagnostic tools. The aim is better care with less administrative burden."
+      },
+      {
+        "type": "h2",
+        "text": "Where do the benefits show?"
+      },
+      {
+        "type": "p",
+        "text": "Typical areas of improvement include:"
+      },
+      {
+        "type": "li",
+        "text": "Patient data management and accessibility"
+      },
+      {
+        "type": "li",
+        "text": "Communication between providers"
+      },
+      {
+        "type": "li",
+        "text": "Billing and insurance processes"
+      },
+      {
+        "type": "li",
+        "text": "Patient engagement through personalised portals"
+      },
+      {
+        "type": "h2",
+        "text": "What should you plan for?"
+      },
+      {
+        "type": "p",
+        "text": "Agree data access rules, integration points and staff training early. Applicable privacy regulation should shape the design, not be added afterwards."
+      }
+    ]
+  },
+  {
+    "slug": "the-rise-of-mobile-first-banking-trends-and-innovations",
+    "title": "Mobile-First Banking: Trends and Innovations",
+    "summary": "What financial institutions need to get right as banking moves to the phone.",
+    "category": "Technology",
+    "date": "10 January 2025",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Mobile-first banking designs services for the phone before any other channel. Success depends on strong security that stays easy to use, real-time transactions, personalised insight and smooth integrations."
+      },
+      {
+        "type": "h2",
+        "text": "From convenience to necessity"
+      },
+      {
+        "type": "p",
+        "text": "Mobile banking is now an expectation. Institutions are rethinking their digital presence around intuitive, secure and capable mobile experiences."
+      },
+      {
+        "type": "h2",
+        "text": "What are the critical success factors?"
+      },
+      {
+        "type": "p",
+        "text": "In fintech builds, these matter most:"
+      },
+      {
+        "type": "li",
+        "text": "Robust security without compromising usability"
+      },
+      {
+        "type": "li",
+        "text": "Real-time transaction processing and notifications"
+      },
+      {
+        "type": "li",
+        "text": "Personalised financial insights"
+      },
+      {
+        "type": "li",
+        "text": "Integration with other financial services"
+      }
+    ]
+  },
+  {
+    "slug": "maximizing-roi-through-strategic-ux-ui-design",
+    "title": "Maximising ROI Through Strategic UX/UI Design",
+    "summary": "Design is an investment that affects conversion, support load and retention.",
+    "category": "Technology",
+    "date": "5 January 2025",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Good UX/UI design pays back by helping more users complete tasks, reducing support requests, improving retention and catching expensive mistakes before development."
+      },
+      {
+        "type": "h2",
+        "text": "More than aesthetics"
+      },
+      {
+        "type": "p",
+        "text": "Thoughtful design can raise conversion rates, reduce customer support costs and improve user retention."
+      },
+      {
+        "type": "h2",
+        "text": "Which principles drive results?"
+      },
+      {
+        "type": "p",
+        "text": "Start from observed behaviour."
+      },
+      {
+        "type": "li",
+        "text": "Research real users and their tasks"
+      },
+      {
+        "type": "li",
+        "text": "Shorten the path to the main action"
+      },
+      {
+        "type": "li",
+        "text": "Prototype and test before building"
+      },
+      {
+        "type": "li",
+        "text": "Design for accessibility and small screens"
+      },
+      {
+        "type": "h2",
+        "text": "How do you measure it?"
+      },
+      {
+        "type": "p",
+        "text": "Track task completion, drop-off points, support tickets and repeat use before and after a redesign."
+      }
+    ]
+  },
+  {
+    "slug": "the-future-of-retail-omnichannel-integration-strategies",
+    "title": "Retail: Omnichannel Integration Strategies",
+    "summary": "Connecting physical and digital shopping into one experience.",
+    "category": "Business Automation",
+    "date": "28 December 2024",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Omnichannel retail connects stores, web and mobile so customers see the same stock, account, prices and loyalty benefits everywhere."
+      },
+      {
+        "type": "h2",
+        "text": "One customer, many channels"
+      },
+      {
+        "type": "p",
+        "text": "Modern retail depends on connecting physical and digital shopping experiences."
+      },
+      {
+        "type": "h2",
+        "text": "What are the key components?"
+      },
+      {
+        "type": "p",
+        "text": "A successful implementation includes:"
+      },
+      {
+        "type": "li",
+        "text": "Real-time inventory synchronisation"
+      },
+      {
+        "type": "li",
+        "text": "Unified customer data"
+      },
+      {
+        "type": "li",
+        "text": "Consistent brand experience across platforms"
+      },
+      {
+        "type": "li",
+        "text": "Integrated loyalty programmes"
+      },
+      {
+        "type": "h2",
+        "text": "Where should you start?"
+      },
+      {
+        "type": "p",
+        "text": "Make inventory accurate first. Most other omnichannel features depend on it."
+      }
+    ]
+  },
+  {
+    "slug": "scaling-your-development-team-a-guide-to-effective-staff-augmentation",
+    "title": "Scaling Your Development Team: Effective Staff Augmentation",
+    "summary": "Add capacity without the overhead of permanent hiring, and integrate people well.",
+    "category": "Software Development",
+    "date": "20 December 2024",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Staff augmentation works when external specialists get clear expectations, real integration into the team, structured knowledge transfer and regular feedback."
+      },
+      {
+        "type": "h2",
+        "text": "Flexible capacity"
+      },
+      {
+        "type": "p",
+        "text": "Maintaining the right development capacity is challenging. Staff augmentation lets you scale a team without the overhead of full-time hiring."
+      },
+      {
+        "type": "h2",
+        "text": "Best practices"
+      },
+      {
+        "type": "p",
+        "text": "For successful integration:"
+      },
+      {
+        "type": "li",
+        "text": "Clear communication channels and expectations"
+      },
+      {
+        "type": "li",
+        "text": "Cultural alignment and team integration"
+      },
+      {
+        "type": "li",
+        "text": "Knowledge transfer protocols"
+      },
+      {
+        "type": "li",
+        "text": "Regular performance monitoring and feedback"
+      }
+    ]
+  },
+  {
+    "slug": "essential-considerations-for-application-maintenance-and-support",
+    "title": "Essential Considerations for Application Maintenance and Support",
+    "summary": "Keeping applications secure, fast and improving after launch.",
+    "category": "Software Development",
+    "date": "15 December 2024",
+    "body": [
+      {
+        "type": "h2",
+        "text": "Quick answer"
+      },
+      {
+        "type": "p",
+        "text": "Effective application maintenance combines proactive monitoring, regular security patching, performance tuning and a steady loop of user feedback."
+      },
+      {
+        "type": "h2",
+        "text": "Why does maintenance matter?"
+      },
+      {
+        "type": "p",
+        "text": "Maintenance and support determine long-term reliability and user satisfaction."
+      },
+      {
+        "type": "h2",
+        "text": "Key practices"
+      },
+      {
+        "type": "p",
+        "text": "Cover at least these:"
+      },
+      {
+        "type": "li",
+        "text": "Proactive monitoring and issue prevention"
+      },
+      {
+        "type": "li",
+        "text": "Security updates and patch management"
+      },
+      {
+        "type": "li",
+        "text": "Performance optimisation"
+      },
+      {
+        "type": "li",
+        "text": "User feedback integration"
+      }
+    ]
+  }
+]

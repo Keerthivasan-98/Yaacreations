@@ -1,0 +1,333 @@
+{
+  "ai-ml": {
+    "what": "AI and machine learning development means building software that learns from data or uses large language models to understand text, answer questions, predict outcomes or automate decisions. YAA Creations designs, builds and integrates these systems into your existing products and workflows.",
+    "approach": "We start with the business decision you want to improve, check whether your data can support it, prove the idea on a small scope and then engineer it for production.",
+    "deliverables": [
+      {
+        "title": "Generative AI and RAG",
+        "text": "Assistants that answer from your own documents and systems, with sources."
+      },
+      {
+        "title": "Machine learning models",
+        "text": "Custom models for classification, forecasting and recommendations."
+      },
+      {
+        "title": "NLP and computer vision",
+        "text": "Extract meaning from text, documents and images."
+      },
+      {
+        "title": "AI integration",
+        "text": "Connect AI capabilities to the CRM, ERP and apps you already run."
+      }
+    ],
+    "tech": [
+      "Python",
+      "LLM APIs",
+      "LangChain",
+      "Node.js",
+      "AWS",
+      "Azure",
+      "Google Cloud"
+    ],
+    "products": [
+      "yaaconnect",
+      "docmotez"
+    ],
+    "faqs": [
+      {
+        "q": "Do we need a lot of data to start with AI?",
+        "a": "Not always. Generative AI and retrieval-based assistants can work from your existing documents. Predictive models need enough relevant historical data, which we assess during discovery."
+      },
+      {
+        "q": "What is the difference between a chatbot and a RAG assistant?",
+        "a": "A scripted chatbot follows predefined paths. A retrieval-augmented generation (RAG) assistant searches your content first and then writes an answer based on what it found."
+      }
+    ]
+  },
+  "custom-software": {
+    "what": "Custom software development is designing and building an application specifically for one organisation’s processes, instead of adapting the business to off-the-shelf software. YAA Creations has delivered custom software since 2019.",
+    "approach": "Bespoke systems that fit how your teams actually work, integrate with what you have and can grow without a rewrite.",
+    "deliverables": [
+      {
+        "title": "Enterprise applications",
+        "text": "Process optimisation, integrations and custom ERP and CRM."
+      },
+      {
+        "title": "Legacy modernisation",
+        "text": "Move ageing systems to a maintainable stack in safe stages."
+      }
+    ],
+    "tech": [
+      "Java",
+      "Python",
+      ".NET",
+      "Node.js",
+      "React",
+      "Angular",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "products": [
+      "yaaconnect",
+      "docmotez"
+    ],
+    "faqs": [
+      {
+        "q": "When is custom software better than off-the-shelf?",
+        "a": "When your process is a competitive advantage, when licences and workarounds cost more than building, or when several tools must behave as one system."
+      },
+      {
+        "q": "Can you modernise an existing system without downtime?",
+        "a": "We plan modernisation in stages, running old and new components side by side to reduce disruption. The achievable downtime depends on the system."
+      }
+    ]
+  },
+  "web-apps": {
+    "what": "A web application is interactive software that runs in the browser, such as a portal, SaaS product or online store. YAA Creations builds these from architecture through deployment.",
+    "approach": "Fast, accessible web platforms with the security and structure enterprise use demands.",
+    "deliverables": [
+      {
+        "title": "Web applications",
+        "text": "Portals, dashboards and line-of-business tools."
+      },
+      {
+        "title": "Enterprise web platforms",
+        "text": "Multi-role systems with integrations and audit trails."
+      },
+      {
+        "title": "E-commerce",
+        "text": "Catalogues, checkout, payments and order management."
+      },
+      {
+        "title": "SaaS development",
+        "text": "Multi-tenant products with subscriptions and administration."
+      }
+    ],
+    "tech": [
+      "React",
+      "Angular",
+      "JavaScript",
+      "Node.js",
+      ".NET",
+      "PHP",
+      "MySQL",
+      "MongoDB"
+    ],
+    "products": [
+      "yaaconnect",
+      "docmotez"
+    ],
+    "faqs": [
+      {
+        "q": "Which framework do you use for web applications?",
+        "a": "We choose per project: React or Angular on the front end, with Node.js, .NET, Java, PHP or Python on the back end."
+      }
+    ]
+  },
+  "mobile-apps": {
+    "what": "Mobile app development covers designing, building and releasing apps for iOS and Android, either natively or from one cross-platform codebase. YAA Creations offers both.",
+    "approach": "Apps people keep using: quick, clear and dependable on real devices and real networks.",
+    "deliverables": [
+      {
+        "title": "Native apps",
+        "text": "Swift for iOS and Kotlin for Android."
+      },
+      {
+        "title": "Cross-platform apps",
+        "text": "React Native or Flutter from a shared codebase."
+      },
+      {
+        "title": "Enterprise mobility",
+        "text": "Attendance, field service and approval apps tied to your systems."
+      }
+    ],
+    "tech": [
+      "React Native",
+      "Flutter",
+      "Swift",
+      "Kotlin"
+    ],
+    "products": [
+      "yaaconnect",
+      "docmotez"
+    ],
+    "faqs": [
+      {
+        "q": "Should we build native or cross-platform?",
+        "a": "Cross-platform suits most business apps and shortens delivery. Native suits apps that depend heavily on device hardware or platform-specific behaviour."
+      }
+    ]
+  },
+  "ui-ux": {
+    "what": "UX design shapes how a product works for its users; UI design shapes how it looks and responds. YAA Creations covers research, product design strategy and interface design.",
+    "approach": "Design decisions tested with prototypes before engineering time is spent.",
+    "deliverables": [
+      {
+        "title": "UX research",
+        "text": "Interviews, journey mapping and usability review."
+      },
+      {
+        "title": "UI design",
+        "text": "Accessible, consistent interfaces and design systems."
+      },
+      {
+        "title": "Product design strategy",
+        "text": "Prioritise features around user and business value."
+      }
+    ],
+    "tech": [
+      "Wireframes",
+      "Interactive prototypes",
+      "Design systems"
+    ],
+    "products": [
+      "yaaconnect"
+    ],
+    "faqs": [
+      {
+        "q": "Can you redesign an existing product?",
+        "a": "Yes. We review current flows, identify friction and redesign in an order your development team can release incrementally."
+      }
+    ]
+  },
+  "automation": {
+    "what": "Business process automation uses software to carry out repeatable tasks such as approvals, data entry, reconciliation and notifications, with people handling the exceptions.",
+    "approach": "We map the current process, remove the steps that add nothing, and automate the rest with clear ownership and logs.",
+    "deliverables": [
+      {
+        "title": "Workflow automation",
+        "text": "Approvals, routing and reminders without spreadsheets."
+      },
+      {
+        "title": "Document processing",
+        "text": "Capture and validate data from forms and invoices."
+      },
+      {
+        "title": "System integration",
+        "text": "Move data between tools once, automatically."
+      }
+    ],
+    "tech": [
+      "Python",
+      "Node.js",
+      ".NET",
+      "REST APIs",
+      "Cloud functions"
+    ],
+    "products": [
+      "yaaconnect"
+    ],
+    "faqs": [
+      {
+        "q": "Which process should we automate first?",
+        "a": "Pick one that is frequent, rule-based, error-prone and easy to measure, such as attendance reconciliation or invoice entry."
+      }
+    ]
+  },
+  "cloud": {
+    "what": "Cloud solutions and integration means running software on platforms such as AWS, Azure or Google Cloud and connecting it with other systems through APIs.",
+    "approach": "Right-sized cloud foundations with repeatable deployments and predictable operations.",
+    "deliverables": [
+      {
+        "title": "Architecture and migration",
+        "text": "Plan and move workloads in controlled stages."
+      },
+      {
+        "title": "DevOps",
+        "text": "Containers and automated build and release pipelines."
+      },
+      {
+        "title": "API integration",
+        "text": "Payments, messaging, ERP, CRM and partner systems."
+      }
+    ],
+    "tech": [
+      "AWS",
+      "Azure",
+      "Google Cloud",
+      "Docker",
+      "Kubernetes",
+      "Jenkins"
+    ],
+    "products": [
+      "yaaconnect",
+      "docmotez"
+    ],
+    "faqs": [
+      {
+        "q": "Which cloud provider do you recommend?",
+        "a": "It depends on your existing licences, team skills, data location needs and the services required. We work with AWS, Azure and Google Cloud."
+      }
+    ]
+  },
+  "maintenance": {
+    "what": "Software maintenance and support keeps a live application secure, fast and useful through monitoring, fixes, updates and user assistance.",
+    "approach": "A team that knows your system and acts before users notice.",
+    "deliverables": [
+      {
+        "title": "Proactive monitoring",
+        "text": "Detect and resolve issues early."
+      },
+      {
+        "title": "Patch management",
+        "text": "Keep dependencies and platforms current."
+      },
+      {
+        "title": "Security maintenance",
+        "text": "Review access, vulnerabilities and backups."
+      },
+      {
+        "title": "Technical support",
+        "text": "Phone, email and live chat support."
+      }
+    ],
+    "tech": [
+      "Monitoring",
+      "CI/CD",
+      "Cloud platforms"
+    ],
+    "products": [
+      "yaaconnect"
+    ],
+    "faqs": [
+      {
+        "q": "Can you maintain software built by another team?",
+        "a": "Yes, after a handover review of the code, infrastructure and documentation."
+      }
+    ]
+  },
+  "staff-augmentation": {
+    "what": "Staff augmentation adds external specialists to your in-house team for as long as you need them, without permanent hiring. YAA Creations provides individuals and dedicated development teams.",
+    "approach": "Scale capacity while keeping control of your roadmap and processes.",
+    "deliverables": [
+      {
+        "title": "Software development",
+        "text": "Front-end, back-end and mobile engineers."
+      },
+      {
+        "title": "Design and QA",
+        "text": "UI/UX designers and test engineers."
+      },
+      {
+        "title": "Cloud and data",
+        "text": "Infrastructure, data and analytics specialists."
+      }
+    ],
+    "tech": [
+      "React",
+      "Angular",
+      "Node.js",
+      ".NET",
+      "Java",
+      "Python",
+      "Flutter"
+    ],
+    "products": [],
+    "faqs": [
+      {
+        "q": "Who manages augmented staff?",
+        "a": "Usually your team lead manages daily priorities; we handle employment, continuity and escalation. A fully managed dedicated team is also possible."
+      }
+    ]
+  }
+}
